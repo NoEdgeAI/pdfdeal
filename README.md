@@ -33,7 +33,7 @@ Handle PDF more easily and simply, utilizing Doc2X's powerful document conversio
 
 [Doc2X](https://doc2x.com/) is a new universal document OCR tool that can convert images or PDF files into Markdown/LaTeX text with formulas and text formatting. It performs better than similar tools in most scenarios. `pdfdeal` provides abstract packaged classes to use Doc2X for requests.
 
-> **Only one document, or no code at all?** [doc2x.com](https://doc2x.com) does it in the browser: [translate a PDF and keep its layout](https://doc2x.com/pdf-translator), or convert it [to Markdown](https://doc2x.com/pdf-to-markdown), [to LaTeX](https://doc2x.com/pdf-to-latex) or [to Word](https://doc2x.com/pdf-to-word) with its formulas and tables. The free plan converts about 200 pages a month. Its paid plans come with [an HTTP API](https://doc2x.com/help/api/) of their own; accounts and keys of doc2x.com are separate from the ones `pdfdeal` uses.
+> **Only one document, or no code at all?** [doc2x.com](https://doc2x.com) does it in the browser: [translate a PDF and keep its layout](https://doc2x.com/pdf-translator), or convert it [to Markdown](https://doc2x.com/pdf-to-markdown), [to LaTeX](https://doc2x.com/pdf-to-latex) or [to Word](https://doc2x.com/pdf-to-word) with its formulas and tables. The free plan converts about 200 pages a month. Accounts of doc2x.com are separate from the API key `pdfdeal` uses.
 
 ### Processing PDFs
 
